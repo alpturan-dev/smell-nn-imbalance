@@ -1,0 +1,7 @@
+Koku,Model,Ayar,Secilen_epoch,MCC,Durulan_epoch,Kayitli_ayar,Kayitli_epoch,Ayni
+Class Data Should Be Private,MLP,1,6,0.9114742472159714,10,1,6,True
+Class Data Should Be Private,ResNet-MLP,0,12,0.9163820597122309,16,0,12,True
+Class Data Should Be Private,FT-Transformer,0,6,0.7537777081077348,10,0,6,True
+Refused Bequest,MLP,1,2,0.03153111631019071,6,1,2,True
+Refused Bequest,ResNet-MLP,1,7,0.030019159593068393,11,1,7,True
+Refused Bequest,FT-Transformer,1,1,0.04387950592179966,5,1,1,True

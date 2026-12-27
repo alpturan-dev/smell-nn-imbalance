@@ -1,0 +1,4 @@
+Model,Deney_sayisi,Medyan,En_buyuk,Sinira_takilan,Oran_yuzde
+FT-Transformer,570,7.0,30,9,1.6
+MLP,570,7.0,30,12,2.1
+ResNet-MLP,570,5.0,22,0,0.0

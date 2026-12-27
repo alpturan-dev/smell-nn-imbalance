@@ -1,0 +1,15 @@
+# Veri ve veriden türetilen büyük dosyalar (Defter 1 ile yeniden üretilir)
+veri/
+*.pkl
+
+# Deneme çalıştırmaları ve defterlerin ara grafikleri
+ciktilar/*_deneme.csv
+ciktilar/*.png
+
+# Makalede kullanılmayan ek dosyalar
+ciktilar/sonuclar_as4_smellml.csv
+ciktilar/tablo_as4_smellml_f1.csv
+ciktilar/sistem_kokulu_sayilari.csv
+
+.ipynb_checkpoints/
+__pycache__/
